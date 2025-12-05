@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CapitaWise - Results</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.0.0"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>CapitaWise</h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#">Login</a></li>
+                <li><a href="#">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="results-display">
+            <h2>Your Financial Health Score</h2>
+            <div id="score-value" style="text-align: center; font-size: 3em; font-weight: bold; margin-bottom: 30px; color: #E0BFFF;"></div>
+            <p id="points-to-next-level" style="text-align: center; font-size: 1.2em; margin-bottom: 30px; color: #e0e0e0;"></p>
+
+            <h3>Financial Breakdown</h3>
+            <canvas id="pieChart" style="max-height: 400px;"></canvas>
+
+            <h3>Suggestions to Improve Your Score</h3>
+            <ul id="suggestions-list">
+                <!-- Suggestions will be loaded here by JavaScript -->
+            </ul>
+
+            <button type="button" id="recalculate-btn">Recalculate</button>
+            <button type="button" id="home-from-results-btn">Back to Home</button>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 CapitaWise. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

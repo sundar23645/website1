@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CapitaWise - Calculate Your Score</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>CapitaWise</h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#">Login</a></li>
+                <li><a href="#">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="calculator-form">
+            <h2>Financial Health Score Calculator</h2>
+            <form id="financial-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" required>
+
+                <label for="age">Age:</label>
+                <input type="number" id="age" required>
+
+                <label for="salary">Monthly Salary:</label>
+                <input type="number" id="salary" required>
+
+                <label for="expenses">Monthly Expenses:</label>
+                <input type="number" id="expenses" required>
+
+                <label for="stocks">Stocks Value:</label>
+                <input type="number" id="stocks">
+
+                <label for="assets">Other Assets Value:</label>
+                <input type="number" id="assets">
+
+                <label for="equity">Equity Value:</label>
+                <input type="number" id="equity">
+
+                <label for="debt">Total Debt:</label>
+                <input type="number" id="debt" required>
+
+                <label for="insurance">Insurance Coverage (Yes/No):</label>
+                <select id="insurance">
+                    <option value="yes">Yes</option>
+                    <option value="no">No</option>
+                </select>
+
+                <label for="retirement-age">Desired Retirement Age:</label>
+                <input type="number" id="retirement-age">
+
+                <label for="goals">Pending Financial Goals:</label>
+                <textarea id="goals"></textarea>
+
+                <button type="submit">Calculate Score</button>
+            </form>
+            <div id="score-result"></div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Fincal. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
